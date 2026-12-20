@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#090806">
+<title>For Amal</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#090806}
+body{min-height:100svh;display:grid;place-items:center;padding:14px;color:#efd28a;font-family:Georgia,serif}
+.frame{width:min(100%,760px);min-height:min(96svh,900px);padding:20px 18px 26px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 42%,rgba(102,69,24,.24),transparent 58%),#090806;border:1px solid #6c5127;box-shadow:0 0 45px #000 inset}
+.frame:before{content:"";position:absolute;inset:8px;border:1px solid #2c2112;pointer-events:none}
+.art{width:min(100%,650px);height:auto;display:block;position:relative;z-index:1}
+.flower{opacity:0;animation:open 1.25s ease-out forwards}
+.f1{animation-delay:.12s}.f2{animation-delay:.3s}.f3{animation-delay:.48s}.f4{animation-delay:.66s}.f5{animation-delay:.84s}
+@keyframes open{from{opacity:0}to{opacity:1}}
+.caption{text-align:center;position:relative;z-index:2;margin-top:-3px;text-shadow:0 0 22px #c58d2c55;animation:rise 1.2s 1s both}
+.name{font-size:clamp(38px,8vw,58px);font-style:italic;letter-spacing:2px;color:#f4dc9d}
+.date{font-size:clamp(18px,4vw,25px);letter-spacing:3px;margin-top:8px;color:#d9b45e}
+.flourish{margin-top:10px;color:#a77b35;letter-spacing:8px;font-size:14px}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.sparkle{animation:shine 2.5s ease-in-out infinite alternate}
+@keyframes shine{from{opacity:.25}to{opacity:1}}
+@media(max-height:650px){.frame{min-height:96svh;padding:8px}.art{width:min(100%,480px);max-height:70svh}.caption{margin-top:-8px}}
+</style>
+</head>
+<body>
+<main class="frame">
+<svg class="art" viewBox="0 0 640 620" role="img" aria-label="A carefully arranged golden bouquet">
+<defs>
+ <linearGradient id="goldPetal" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff0bd"/><stop offset=".25" stop-color="#edcf7c"/><stop offset=".62" stop-color="#bd852d"/><stop offset="1" stop-color="#f5dfa0"/>
+ </linearGradient>
+ <linearGradient id="goldLeaf" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#d8b35c"/><stop offset=".55" stop-color="#765018"/><stop offset="1" stop-color="#2c1d0d"/>
+ </linearGradient>
+ <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+  <stop stop-color="#9a7130"/><stop offset=".45" stop-color="#4b3213"/><stop offset="1" stop-color="#b58b42"/>
+ </linearGradient>
+ <radialGradient id="heart"><stop stop-color="#fff0b5"/><stop offset=".45" stop-color="#d5a448"/><stop offset="1" stop-color="#68420f"/></radialGradient>
+ <g id="bloom">
+  <g fill="url(#goldPetal)" stroke="#f0d58c" stroke-width="1.1">
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(45)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(90)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(135)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(180)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(225)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(270)"/>
+   <path d="M0 -12 C-18 -29 -17 -55 0 -72 C17 -55 18 -29 0 -12Z" transform="rotate(315)"/>
+  </g>
+  <g fill="#e8c46b" stroke="#d4a54b" stroke-width=".8">
+   <path d="M0 -8 C-12 -21 -10 -42 0 -52 C10 -42 12 -21 0 -8Z" transform="rotate(22.5)"/>
+   <path d="M0 -8 C-12 -21 -10 -42 0 -52 C10 -42 12 -21 0 -8Z" transform="rotate(112.5)"/>
+   <path d="M0 -8 C-12 -21 -10 -42 0 -52 C10 -42 12 -21 0 -8Z" transform="rotate(202.5)"/>
+   <path d="M0 -8 C-12 -21 -10 -42 0 -52 C10 -42 12 -21 0 -8Z" transform="rotate(292.5)"/>
+  </g>
+  <circle r="15" fill="url(#heart)" stroke="#f4dc9d" stroke-width="1.8"/>
+  <g fill="#fff0bd"><circle cx="-5" cy="-3" r="2"/><circle cx="4" cy="-6" r="2"/><circle cx="6" cy="3" r="2"/><circle cx="-3" cy="6" r="2"/><circle r="2.4"/></g>
+ </g>
+ <g id="leaf">
+  <path d="M0 0 C-22 -30 -57 -34 -76 -14 C-53 14 -22 22 0 0Z" fill="url(#goldLeaf)" stroke="#c49a4a" stroke-width="1.5"/>
+  <path d="M-3 0 Q-39 -11 -69 -14" fill="none" stroke="#f1d78d" stroke-width="1.4"/>
+  <path d="M-37 -10l-12 -15M-48 -7l-15 5" stroke="#c9a45a" stroke-width="1"/>
+ </g>
+</defs>
+<!-- Fine corner ornaments -->
+<g fill="none" stroke="#92703a" stroke-width="1" opacity=".65">
+ <path d="M35 42h30M50 27v30M575 42h30M590 27v30M35 570h30M50 555v30M575 570h30M590 555v30"/>
+ <circle cx="50" cy="42" r="5"/><circle cx="590" cy="42" r="5"/><circle cx="50" cy="570" r="5"/><circle cx="590" cy="570" r="5"/>
+</g>
+<!-- stems first, behind the flowers -->
+<g fill="none" stroke-linecap="round">
+ <path d="M320 205 C300 330 310 420 320 495 M225 275 C235 365 290 425 320 495 M415 275 C405 365 350 425 320 495 M155 365 C220 415 275 455 320 495 M485 365 C420 415 365 455 320 495" stroke="#795019" stroke-width="5"/>
+ <path d="M320 205 C300 330 310 420 320 495 M225 275 C235 365 290 425 320 495 M415 275 C405 365 350 425 320 495" stroke="#d5ad5a" stroke-width="1.3"/>
+</g>
+<!-- leaves -->
+<g>
+ <use href="#leaf" transform="translate(270 380) rotate(-18)"/>
+ <use href="#leaf" transform="translate(370 385) scale(-1 1) rotate(-15)"/>
+ <use href="#leaf" transform="translate(245 430) rotate(12)"/>
+ <use href="#leaf" transform="translate(395 430) scale(-1 1) rotate(12)"/>
+ <use href="#leaf" transform="translate(310 450) rotate(-10) scale(.8)"/>
+</g>
+<!-- bouquet wrap -->
+<path d="M145 365 Q220 390 260 465 L320 555 L380 465 Q420 390 495 365 L450 500 L320 590 L190 500Z" fill="url(#paper)" stroke="#d1aa5b" stroke-width="2.2"/>
+<path d="M145 365 Q225 410 295 540 L320 555 L270 440Z" fill="#8b6428" opacity=".55" stroke="#cba75a"/>
+<path d="M495 365 Q415 410 345 540 L320 555 L370 440Z" fill="#34230f" opacity=".42" stroke="#cba75a"/>
+<path d="M174 383Q235 420 285 515M466 383Q405 420 355 515" fill="none" stroke="#e6c778" stroke-width="1.5"/>
+<!-- ribbon -->
+<path d="M312 492Q275 465 255 490Q266 524 313 510Z M328 492Q365 465 385 490Q374 524 327 510Z" fill="#a77b30" stroke="#e7c779" stroke-width="2"/>
+<path d="M312 500L300 545L320 532L340 545L328 500Z" fill="#c49a48" stroke="#f0d58c" stroke-width="1.5"/>
+<ellipse cx="320" cy="495" rx="13" ry="11" fill="#f0d58c" stroke="#fff0bd" stroke-width="2"/>
+<!-- balanced flower arrangement -->
+<g class="flower f1" transform="translate(320 190) scale(1.02)"><use href="#bloom"/></g>
+<g class="flower f2" transform="translate(225 270) scale(.86)"><use href="#bloom"/></g>
+<g class="flower f3" transform="translate(415 270) scale(.86)"><use href="#bloom"/></g>
+<g class="flower f4" transform="translate(155 355) scale(.72)"><use href="#bloom"/></g>
+<g class="flower f5" transform="translate(485 355) scale(.72)"><use href="#bloom"/></g>
+<!-- subtle floating glints -->
+<g class="sparkle" stroke="#c99b49" stroke-width="1.4" fill="#f6e2a7">
+ <path d="M105 185h18m-9 -9v18M517 170h18m-9 -9v18M105 470h14m-7 -7v14M520 455h14m-7 -7v14"/>
+ <circle cx="130" cy="250" r="2"/><circle cx="510" cy="245" r="2"/><circle cx="320" cy="85" r="2"/>
+</g>
+</svg>
+<section class="caption">
+ <div class="name">Amal</div>
+ <div class="date">1977/2/24</div>
+ <div class="flourish">— ✧ —</div>
+</section>
+</main>
+</body>
+</html>
